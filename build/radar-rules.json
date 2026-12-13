@@ -678,29 +678,6 @@
       }
     ]
   },
-  "dianping.com": {
-    "_name": "大众点评",
-    ".": [
-      {
-        "title": "用户动态",
-        "docs": "https://docs.rsshub.app/routes/dianping",
-        "source": [
-          "/member/:id"
-        ],
-        "target": "/dianping/dianping/user/:id"
-      }
-    ],
-    "m": [
-      {
-        "title": "用户动态",
-        "docs": "https://docs.rsshub.app/routes/dianping",
-        "source": [
-          "/userprofile/:id"
-        ],
-        "target": "/dianping/dianping/user/:id"
-      }
-    ]
-  },
   "dingshao.cn": {
     "_name": "盯梢",
     "www": [
@@ -1518,6 +1495,27 @@
       }
     ]
   },
+  "amis-outlook.org": {
+    "_name": "Agricultural Market Information System (AMIS)",
+    "www": [
+      {
+        "title": "Market Monitor Archive",
+        "docs": "https://docs.rsshub.app/routes/amis-outlook",
+        "source": [
+          "/market-monitor"
+        ],
+        "target": "/amis-outlook/market-monitor"
+      },
+      {
+        "title": "Market News Summary",
+        "docs": "https://docs.rsshub.app/routes/amis-outlook",
+        "source": [
+          "/home"
+        ],
+        "target": "/amis-outlook/market-news-summary"
+      }
+    ]
+  },
   "amz123.com": {
     "_name": "Amz123",
     ".": [
@@ -1744,6 +1742,29 @@
           "/blog"
         ],
         "target": "/deltaio/blog"
+      }
+    ]
+  },
+  "dianping.com": {
+    "_name": "大众点评",
+    ".": [
+      {
+        "title": "用户动态",
+        "docs": "https://docs.rsshub.app/routes/dianping",
+        "source": [
+          "/member/:id"
+        ],
+        "target": "/dianping/dianping/user/:id"
+      }
+    ],
+    "m": [
+      {
+        "title": "用户动态",
+        "docs": "https://docs.rsshub.app/routes/dianping",
+        "source": [
+          "/userprofile/:id"
+        ],
+        "target": "/dianping/dianping/user/:id"
       }
     ]
   },
@@ -13647,14 +13668,14 @@
       }
     ]
   },
-  "baobua.com": {
+  "baobua.net": {
     "_name": "BaoBua",
     ".": [
       {
         "title": "Category",
         "docs": "https://docs.rsshub.app/routes/baobua",
         "source": [
-          "/cat/:category"
+          "/category/:category"
         ],
         "target": "/baobua/category/:category"
       },
@@ -14088,13 +14109,13 @@
     ]
   },
   "blogread.cn": {
-    "_name": "技术头条",
+    "_name": "IT博客技术大学习",
     ".": [
       {
         "title": "最新文章",
         "docs": "https://docs.rsshub.app/routes/blogread",
         "source": [
-          "/news/newest.php"
+          "/it/newest"
         ],
         "target": "/blogread/newest"
       }
@@ -22563,6 +22584,19 @@
           "/"
         ],
         "target": "/fda/cdrh"
+      }
+    ]
+  },
+  "feedtrade.com.cn": {
+    "_name": "中国饲料行业信息网",
+    "www": [
+      {
+        "title": "饲料周报",
+        "docs": "https://docs.rsshub.app/routes/feedtrade",
+        "source": [
+          "/module/subscription/web/project/index"
+        ],
+        "target": "/feedtrade/weekly"
       }
     ]
   },
@@ -36029,7 +36063,7 @@
   },
   "my-formosa.com.tw": {
     "_name": "美麗島電子報",
-    "m": [
+    ".": [
       {
         "title": "首頁",
         "docs": "https://docs.rsshub.app/routes/my-formosa",
@@ -36113,6 +36147,19 @@
           "/"
         ],
         "target": "/myfigurecollection/:category?/:language?"
+      }
+    ]
+  },
+  "nahs.org.cn": {
+    "_name": "全国畜牧总站",
+    "www": [
+      {
+        "title": "监测预警",
+        "docs": "https://docs.rsshub.app/routes/nahs",
+        "source": [
+          "/jcyj/:category/"
+        ],
+        "target": "/nahs/jcyj/:category"
       }
     ]
   },
@@ -51551,19 +51598,6 @@
       }
     ]
   },
-  "xmanhua.com": {
-    "_name": "X 漫画",
-    ".": [
-      {
-        "title": "最新动态",
-        "docs": "https://docs.rsshub.app/routes/xmanhua",
-        "source": [
-          "/:uid"
-        ],
-        "target": "/xmanhua/:uid"
-      }
-    ]
-  },
   "xml.com": {
     "_name": "XML.com",
     "www": [
@@ -52420,6 +52454,29 @@
       }
     ]
   },
+  "zju.edu.cn": {
+    "_name": "浙江大学",
+    "zjumaa": [
+      {
+        "title": "展览信息",
+        "docs": "https://docs.rsshub.app/routes/zju",
+        "source": [
+          "/:type/list.htm",
+          "/:type"
+        ],
+        "target": "/zju/zjumaa/exhibition/:type"
+      },
+      {
+        "title": "通知公告",
+        "docs": "https://docs.rsshub.app/routes/zju",
+        "source": [
+          "/71798/list.htm",
+          "/71798"
+        ],
+        "target": "/zju/zjumaa/notice"
+      }
+    ]
+  },
   "zjut.edu.cn": {
     "_name": "浙江工业大学",
     "www": [
@@ -52791,7 +52848,7 @@
       }
     ]
   },
-  "hao6v.me": {
+  "hao6v.cc": {
     "_name": "6v 电影",
     "www": [
       {
@@ -63301,14 +63358,6 @@
     "_name": "知乎",
     "www": [
       {
-        "title": "用户想法",
-        "docs": "https://docs.rsshub.app/routes/zhihu",
-        "source": [
-          "/people/:id/pins"
-        ],
-        "target": "/zhihu/people/pins/:id"
-      },
-      {
         "title": "xhu - 收藏夹",
         "docs": "https://docs.rsshub.app/routes/zhihu",
         "source": [
@@ -63355,6 +63404,14 @@
           "/people/:id/answers"
         ],
         "target": "/zhihu/people/answers/:id"
+      },
+      {
+        "title": "用户想法",
+        "docs": "https://docs.rsshub.app/routes/zhihu",
+        "source": [
+          "/people/:id/pins"
+        ],
+        "target": "/zhihu/people/pins/:id"
       },
       {
         "title": "用户文章",
